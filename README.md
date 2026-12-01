@@ -4,9 +4,9 @@ Project for the **Introduction to Computer Architecture (IAC)** course at Instit
 
 *Chuva de Meteoros* ("Meteor Shower") is an arcade game written entirely in **PEPE-16 assembly** and run on a simulated computer built in the course's circuit simulator, with a pixel screen, a keypad, hex displays and a media center for sounds and videos.
 
-![Gameplay](docs/gameplay.gif)
-
-*Reconstruction of a game frame sequence, drawn from the sprite tables, colours and screen layout in `grupo02.asm` over the game's own starfield background. Energy is shown on the hex displays.*
+<p align="center">
+  <img src="docs/gameplay.gif" alt="Gameplay">
+</p>
 
 ## Course Objectives
 
